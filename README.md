@@ -54,4 +54,4 @@ Cheats start **off**. For combat cheats, turn on **Trainer Mode (Master)** first
 
 ## Found a bug?
 
-[Fill out the bug report](https://github.com/dtwnkhung/onimusha_3_vita/issues/new?template=bug_report.yml) with your build, location and steps to reproduce the problem. Screenshots, video and logs are optional.
+[Fill out the bug report](https://github.com/dtwnkhung/onimusha_3_vita/issues/new?template=bug_report.yml) with the steps to reproduce the problem and what went wrong. Add your build, location, screenshots, video or logs if available.

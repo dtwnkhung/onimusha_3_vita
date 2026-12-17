@@ -10,18 +10,14 @@ body:
   - type: input
     id: version
     attributes:
-      label: Game version or build
-      description: If you don't know the version, enter the VPK filename or build date.
-    validations:
-      required: true
+      label: Game version or build (optional)
+      description: You can also use the VPK filename or build date.
   - type: input
     id: location
     attributes:
-      label: Map or area
+      label: Map or area (optional)
       description: A name, map ID or description is fine. For startup issues, enter "Launch" or "Main menu".
       placeholder: "Sakai Port (0x0504)"
-    validations:
-      required: true
   - type: input
     id: boss
     attributes:
