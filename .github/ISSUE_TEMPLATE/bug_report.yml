@@ -37,11 +37,9 @@ body:
   - type: textarea
     id: result
     attributes:
-      label: What went wrong?
+      label: What went wrong? (optional)
       description: Tell us what you expected and what happened instead. Include any error code and how often it happens.
       placeholder: "The game closed on the first hit. This happened twice in three attempts."
-    validations:
-      required: true
   - type: textarea
     id: media
     attributes:
