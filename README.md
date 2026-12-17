@@ -1,6 +1,6 @@
 # Onimusha 3: Demon Siege — PS Vita
 
-**Test build** · [Report a bug](https://github.com/dtwnkhung/onimusha_3_vita/issues/new)
+**Test build** · [Report a bug](https://github.com/dtwnkhung/onimusha_3_vita/issues/new?template=bug_report.yml)
 
 ## Installation
 
@@ -42,4 +42,4 @@ Cheats start **off**. For combat cheats, turn on **Trainer Mode (Master)** first
 
 ## Found a bug?
 
-[Open an issue](https://github.com/dtwnkhung/onimusha_3_vita/issues/new) with your **build version**, **area or boss**, what you did and what happened. Mention any trainer options you used. A screenshot or short clip helps.
+[Fill out the bug report](https://github.com/dtwnkhung/onimusha_3_vita/issues/new?template=bug_report.yml) with your build, location and steps to reproduce the problem. Screenshots, video and logs are optional.

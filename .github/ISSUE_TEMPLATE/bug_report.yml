@@ -1,0 +1,60 @@
+name: Bug report
+description: Report a crash, freeze, gameplay issue or visual glitch in Onimusha 3 for PS Vita.
+title: "[Bug] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Give your report a short title, such as **Crash during combat at Sakai Port**.
+        Please report one bug at a time.
+  - type: input
+    id: version
+    attributes:
+      label: Game version or build
+      description: If you don't know the version, enter the VPK filename or build date.
+    validations:
+      required: true
+  - type: input
+    id: location
+    attributes:
+      label: Map or area
+      description: A name, map ID or description is fine. For startup issues, enter "Launch" or "Main menu".
+      placeholder: "Sakai Port (0x0504)"
+    validations:
+      required: true
+  - type: input
+    id: boss
+    attributes:
+      label: Boss or enemy (optional)
+      description: Enter the name or describe the enemy if you don't know its name.
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Start with where you loaded your save. Include any trainer options or warps you used.
+      placeholder: |
+        1. Load a save near Sakai Port.
+        2. Enter the area and wait for enemies to appear.
+        3. Lock on and attack.
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: What went wrong?
+      description: Tell us what you expected and what happened instead. Include any error code and how often it happens.
+      placeholder: "The game closed on the first hit. This happened twice in three attempts."
+    validations:
+      required: true
+  - type: textarea
+    id: media
+    attributes:
+      label: Screenshots or video (optional)
+      description: Drag a screenshot or short clip here, or paste a link.
+  - type: textarea
+    id: logs
+    attributes:
+      label: Log files (optional)
+      description: |
+        If available, attach `boot.log` or `oni3_perf.log` from `ux0:data/onimusha3/` or paste the relevant lines.
+        Remove personal information before uploading. Please leave out game files and saves.
