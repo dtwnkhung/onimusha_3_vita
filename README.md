@@ -2,6 +2,18 @@
 
 **Test build** · [Report a bug](https://github.com/dtwnkhung/onimusha_3_vita/issues/new?template=bug_report.yml)
 
+## Requirements
+
+- A PS Vita with homebrew enabled (HENkaku/taiHEN) and **VitaShell**.
+- **`libshacccg.suprx`** for graphics. In VitaShell, check for `ur0:data/libshacccg.suprx`. If it's already there, skip the setup below.
+- **No extra `.skprx` plugins are required** for this build. You don’t need to install `kubridge.skprx` or `fd_fix.skprx` for this game.
+
+### If libshacccg.suprx is missing
+
+1. Make sure **PSM Runtime** is updated to **2.01**.
+2. Follow the [ShaRKF00D instructions](https://github.com/OsirizX/ShaRKF00D#readme) to install and run the tool. Wait for it to close.
+3. Check that `ur0:data/libshacccg.suprx` now exists. The game loads it directly, so leave `tai/config.txt` unchanged.
+
 ## Installation
 
 1. Copy the prepared `onimusha3` data folder to `ux0:data/` on your Vita.
